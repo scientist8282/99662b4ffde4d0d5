@@ -1,0 +1,412 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.88,0:00:03.62,Default,,0,0,0,,&gt;&gt; ♪ I USED TO GO
+Dialogue: 0,0:00:03.71,0:00:04.29,Default,,0,0,0,,TO A HUMAN SCHOOL
+Dialogue: 0,0:00:04.38,0:00:05.50,Default,,0,0,0,,WHERE EVERYONE WAS THE SAME
+Dialogue: 0,0:00:05.59,0:00:06.77,Default,,0,0,0,,NOW I GO TO AN ANIMAL SCHOOL
+Dialogue: 0,0:00:06.87,0:00:08.28,Default,,0,0,0,,'CAUSE LYON'S MY LAST NAME
+Dialogue: 0,0:00:08.38,0:00:09.63,Default,,0,0,0,,MY GYM PARTNER'S
+Dialogue: 0,0:00:09.72,0:00:10.36,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:10.45,0:00:11.12,Default,,0,0,0,,&gt;&gt; ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:11.22,0:00:12.21,Default,,0,0,0,,&gt;&gt; ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:12.31,0:00:12.95,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:13.04,0:00:13.78,Default,,0,0,0,,&gt;&gt; ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:13.87,0:00:14.61,Default,,0,0,0,,&gt;&gt; ♪ BULL SHARK, PORCUPINE
+Dialogue: 0,0:00:14.71,0:00:15.22,Default,,0,0,0,,I DON'T KNOW WHAT
+Dialogue: 0,0:00:15.31,0:00:15.79,Default,,0,0,0,,GOING TO THIS SCHOOL'S
+Dialogue: 0,0:00:15.89,0:00:16.53,Default,,0,0,0,,A PAIN IN THE-- ♪
+Dialogue: 0,0:00:16.62,0:00:17.36,Default,,0,0,0,,&gt;&gt; ADAM!
+Dialogue: 0,0:00:17.46,0:00:18.45,Default,,0,0,0,,&gt;&gt; WHAT? I WAS GONNA SAY "NECK."
+Dialogue: 0,0:00:18.54,0:00:19.53,Default,,0,0,0,,&gt;&gt; OH. THAT'S OK, THEN.
+Dialogue: 0,0:00:19.63,0:00:20.46,Default,,0,0,0,,&gt;&gt; ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:20.56,0:00:21.20,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:21.29,0:00:22.03,Default,,0,0,0,,&gt;&gt; ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:22.12,0:00:23.14,Default,,0,0,0,,&gt;&gt; ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:23.24,0:00:23.88,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:23.98,0:00:24.65,Default,,0,0,0,,&gt;&gt; ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:24.74,0:00:25.89,Default,,0,0,0,,&gt;&gt; ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:25.99,0:00:26.63,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:26.73,0:00:27.47,Default,,0,0,0,,&gt;&gt; ♪ MONKEY, MONKEY, MONKEY ♪
+Dialogue: 0,0:00:27.56,0:00:28.65,Default,,0,0,0,,&gt;&gt; ♪ MY GYM PARTNER'S
+Dialogue: 0,0:00:28.74,0:00:30.18,Default,,0,0,0,,A MONKEY ♪
+Dialogue: 0,0:00:40.70,0:00:41.53,Default,,0,0,0,,[BELL RINGING]
+Dialogue: 0,0:00:41.62,0:00:43.25,Default,,0,0,0,,&gt;&gt; ATTENTION, YOUNG PEOPLE.
+Dialogue: 0,0:00:43.35,0:00:44.73,Default,,0,0,0,,THIS IS YOUR BELOVED PRINCIPAL
+Dialogue: 0,0:00:44.82,0:00:45.94,Default,,0,0,0,,WITH YOUR FIFTH ANNOUNCEMENT OF
+Dialogue: 0,0:00:46.03,0:00:47.85,Default,,0,0,0,,THE DAY.
+Dialogue: 0,0:00:47.95,0:00:50.06,Default,,0,0,0,,THAT IS ALL.
+Dialogue: 0,0:00:50.16,0:00:52.49,Default,,0,0,0,,WARTHOG, I NEED SOMETHING TO DO.
+Dialogue: 0,0:00:52.59,0:00:53.33,Default,,0,0,0,,&gt;&gt; YOU CAN FILL OUT THIS
+Dialogue: 0,0:00:53.42,0:00:55.27,Default,,0,0,0,,PAPERWORK FOR THE NEW STUDENT.
+Dialogue: 0,0:00:55.37,0:00:57.45,Default,,0,0,0,,I'VE GOT A CRAMP.
+Dialogue: 0,0:00:57.54,0:00:59.11,Default,,0,0,0,,&gt;&gt; NEW STUDENT?
+Dialogue: 0,0:00:59.20,0:01:00.99,Default,,0,0,0,,OH, MRS. WARTHOG, THAT MEANS
+Dialogue: 0,0:01:01.09,0:01:02.88,Default,,0,0,0,,WE'RE OFFICIALLY OVERCROWDED.
+Dialogue: 0,0:01:02.98,0:01:04.48,Default,,0,0,0,,HELLO, AUTOMATIC EMERGENCY
+Dialogue: 0,0:01:04.58,0:01:06.59,Default,,0,0,0,,STATE FUNDING.
+Dialogue: 0,0:01:10.46,0:01:13.59,Default,,0,0,0,,&gt;&gt; HOORAY.
+Dialogue: 0,0:01:13.69,0:01:15.03,Default,,0,0,0,,&gt;&gt; HEY, ADAM!
+Dialogue: 0,0:01:15.13,0:01:16.41,Default,,0,0,0,,DID YOU HEAR THERE'S A NEW KID
+Dialogue: 0,0:01:16.50,0:01:18.26,Default,,0,0,0,,COMING TO OLD C.D.M.S.?
+Dialogue: 0,0:01:18.35,0:01:19.25,Default,,0,0,0,,DID YOU, DID YOU, DID YOU, DID
+Dialogue: 0,0:01:19.34,0:01:20.01,Default,,0,0,0,,YOU, DID YOU, DID YOU, DID YOU,
+Dialogue: 0,0:01:20.11,0:01:21.01,Default,,0,0,0,,DID YOU, DID YOU, DID YOU, DID
+Dialogue: 0,0:01:21.10,0:01:25.58,Default,,0,0,0,,YOU, DID YOU, DID--AAH!
+Dialogue: 0,0:01:25.68,0:01:26.64,Default,,0,0,0,,SO DID YOU?
+Dialogue: 0,0:01:26.73,0:01:27.43,Default,,0,0,0,,&gt;&gt; I DID.
+Dialogue: 0,0:01:27.53,0:01:28.55,Default,,0,0,0,,&gt;&gt; I CAN'T WAIT TO MEET THIS
+Dialogue: 0,0:01:28.65,0:01:29.32,Default,,0,0,0,,ONE.
+Dialogue: 0,0:01:29.42,0:01:30.35,Default,,0,0,0,,I MEAN, THE LAST NEW KID DIDN'T
+Dialogue: 0,0:01:30.44,0:01:31.66,Default,,0,0,0,,WORK OUT SO WELL.
+Dialogue: 0,0:01:31.75,0:01:33.83,Default,,0,0,0,,&gt;&gt; JAKE, I'M THE LAST NEW KID.
+Dialogue: 0,0:01:33.92,0:01:34.50,Default,,0,0,0,,&gt;&gt; THAT'S WHAT I LIKE ABOUT
+Dialogue: 0,0:01:34.59,0:01:35.78,Default,,0,0,0,,YOU, ADAM, ALWAYS WILLING TO
+Dialogue: 0,0:01:35.87,0:01:36.73,Default,,0,0,0,,MAKE A POINT AT YOUR OWN
+Dialogue: 0,0:01:36.83,0:01:37.63,Default,,0,0,0,,EXPENSE.
+Dialogue: 0,0:01:37.73,0:01:39.87,Default,,0,0,0,,&gt;&gt; EHH.
+Dialogue: 0,0:01:39.97,0:01:41.06,Default,,0,0,0,,&gt;&gt; AS YOU MAY HAVE HEARD, WE
+Dialogue: 0,0:01:41.15,0:01:42.72,Default,,0,0,0,,HAVE A NEW STUDENT IN OUR CLASS
+Dialogue: 0,0:01:42.81,0:01:43.64,Default,,0,0,0,,TODAY.
+Dialogue: 0,0:01:43.74,0:01:45.85,Default,,0,0,0,,NOW I KNOW YOU'RE ALL EXCITED,
+Dialogue: 0,0:01:45.94,0:01:47.16,Default,,0,0,0,,ESPECIALLY AFTER THE LAST NEW
+Dialogue: 0,0:01:47.25,0:01:49.01,Default,,0,0,0,,KID DIDN'T WORK OUT SO GREAT.
+Dialogue: 0,0:01:49.11,0:01:50.07,Default,,0,0,0,,&gt;&gt; EHH.
+Dialogue: 0,0:01:50.16,0:01:54.48,Default,,0,0,0,,&gt;&gt; SO LET'S CROSS OUR FINGERS.
+Dialogue: 0,0:01:56.52,0:01:57.74,Default,,0,0,0,,UH, OH, RIGHT.
+Dialogue: 0,0:01:57.83,0:01:58.60,Default,,0,0,0,,BAD IDEA.
+Dialogue: 0,0:01:58.70,0:02:00.84,Default,,0,0,0,,WELL, ANYWAY, LET'S SAY HELLO
+Dialogue: 0,0:02:00.94,0:02:02.83,Default,,0,0,0,,TO TEDDY TRUMAN.
+Dialogue: 0,0:02:02.92,0:02:04.52,Default,,0,0,0,,&gt;&gt; THAT'S ME--TEDDY TRUMAN.
+Dialogue: 0,0:02:04.61,0:02:05.47,Default,,0,0,0,,WHOO-HOO!
+Dialogue: 0,0:02:05.57,0:02:06.47,Default,,0,0,0,,HELLO, EVERYBODY.
+Dialogue: 0,0:02:06.56,0:02:07.58,Default,,0,0,0,,HOW Y'ALL DOING?
+Dialogue: 0,0:02:07.68,0:02:09.41,Default,,0,0,0,,&gt;&gt; HIYA, TEDDY.
+Dialogue: 0,0:02:09.50,0:02:10.52,Default,,0,0,0,,&gt;&gt; HI, TEDDY!
+Dialogue: 0,0:02:10.62,0:02:11.68,Default,,0,0,0,,WAIT. WHAT AM I DOING?
+Dialogue: 0,0:02:11.77,0:02:13.47,Default,,0,0,0,,&gt;&gt; SO, TEDDY, WHAT SCHOOL DID
+Dialogue: 0,0:02:13.56,0:02:15.10,Default,,0,0,0,,YOU TRANSFER FROM?
+Dialogue: 0,0:02:15.19,0:02:16.98,Default,,0,0,0,,&gt;&gt; THE SCHOOL OF HARD KNOCKS.
+Dialogue: 0,0:02:17.08,0:02:19.06,Default,,0,0,0,,GET IT?
+Dialogue: 0,0:02:19.16,0:02:20.44,Default,,0,0,0,,HARD KNOCKS?
+Dialogue: 0,0:02:20.53,0:02:21.52,Default,,0,0,0,,WHO-HOO!
+Dialogue: 0,0:02:21.62,0:02:23.06,Default,,0,0,0,,[LAUGHTER]
+Dialogue: 0,0:02:26.83,0:02:29.29,Default,,0,0,0,,&gt;&gt; THAT NEW KID IS FUNNY!
+Dialogue: 0,0:02:29.39,0:02:30.29,Default,,0,0,0,,&gt;&gt; LOOKS LIKE HE'S WORKING OUT
+Dialogue: 0,0:02:30.38,0:02:31.50,Default,,0,0,0,,BETTER THAN THE LAST NEW KID
+Dialogue: 0,0:02:31.59,0:02:32.49,Default,,0,0,0,,ALREADY.
+Dialogue: 0,0:02:32.58,0:02:34.59,Default,,0,0,0,,&gt;&gt; GUYS, THAT ISN'T A KID.
+Dialogue: 0,0:02:34.69,0:02:35.81,Default,,0,0,0,,IT'S A DUMMY.
+Dialogue: 0,0:02:35.91,0:02:38.69,Default,,0,0,0,,&gt;&gt; HARSH, DUDE.
+Dialogue: 0,0:02:38.79,0:02:40.13,Default,,0,0,0,,&gt;&gt; AND THEN THE TIGER SAID, "I
+Dialogue: 0,0:02:40.22,0:02:42.17,Default,,0,0,0,,HAVEN'T HAD A BITE IN 3 DAYS."
+Dialogue: 0,0:02:42.27,0:02:43.71,Default,,0,0,0,,SO YOU KNOW WHAT I DID?
+Dialogue: 0,0:02:43.80,0:02:45.37,Default,,0,0,0,,I GAVE HIM A SANDWICH.
+Dialogue: 0,0:02:45.47,0:02:46.53,Default,,0,0,0,,WHOO-HOO!
+Dialogue: 0,0:02:46.62,0:02:47.74,Default,,0,0,0,,&gt;&gt; HA HA HA!
+Dialogue: 0,0:02:47.83,0:02:49.94,Default,,0,0,0,,&gt;&gt; HA HA HA!
+Dialogue: 0,0:02:50.04,0:02:50.71,Default,,0,0,0,,&gt;&gt; HEY, ADAM.
+Dialogue: 0,0:02:50.81,0:02:52.03,Default,,0,0,0,,THE NEW KID IS REGALING US WITH
+Dialogue: 0,0:02:52.12,0:02:53.62,Default,,0,0,0,,MUCH FUNNIER JOKES THAN THE OLD
+Dialogue: 0,0:02:53.71,0:02:54.70,Default,,0,0,0,,NEW KID.
+Dialogue: 0,0:02:54.80,0:02:55.54,Default,,0,0,0,,&gt;&gt; YEAH.
+Dialogue: 0,0:02:55.63,0:02:58.28,Default,,0,0,0,,I'M SURE HE'S HILARIOUS...FOR A
+Dialogue: 0,0:02:58.38,0:02:59.31,Default,,0,0,0,,PUPPET.
+Dialogue: 0,0:02:59.41,0:03:00.27,Default,,0,0,0,,&gt;&gt; ADAM LYON, YOU TAKE THAT
+Dialogue: 0,0:03:00.36,0:03:01.29,Default,,0,0,0,,BACK.
+Dialogue: 0,0:03:01.39,0:03:02.64,Default,,0,0,0,,&gt;&gt; YES! THAT'S A HORRIBLE THING
+Dialogue: 0,0:03:02.73,0:03:04.20,Default,,0,0,0,,TO SAY.
+Dialogue: 0,0:03:04.30,0:03:05.52,Default,,0,0,0,,&gt;&gt; WHAT'S A PUPPET?
+Dialogue: 0,0:03:05.61,0:03:06.41,Default,,0,0,0,,&gt;&gt; BEATS ME.
+Dialogue: 0,0:03:06.50,0:03:07.75,Default,,0,0,0,,&gt;&gt; I HAVE NO IDEA.
+Dialogue: 0,0:03:07.84,0:03:08.67,Default,,0,0,0,,&gt;&gt; A PUPPET!
+Dialogue: 0,0:03:08.77,0:03:10.11,Default,,0,0,0,,YOU KNOW, LIKE THIS.
+Dialogue: 0,0:03:10.21,0:03:12.51,Default,,0,0,0,,&gt;&gt; HELLO. I'M STUPID HAND.
+Dialogue: 0,0:03:12.61,0:03:13.70,Default,,0,0,0,,I JUST TRANSFERRED FROM
+Dialogue: 0,0:03:13.79,0:03:15.90,Default,,0,0,0,,HAND-MODELING SCHOOL.
+Dialogue: 0,0:03:16.00,0:03:18.05,Default,,0,0,0,,&gt;&gt; HIYA, STUPID HAND!
+Dialogue: 0,0:03:18.14,0:03:18.94,Default,,0,0,0,,&gt;&gt; WHOA!
+Dialogue: 0,0:03:19.03,0:03:21.27,Default,,0,0,0,,THAT'S, LIKE, TWO NEW KIDS IN
+Dialogue: 0,0:03:21.37,0:03:22.59,Default,,0,0,0,,ONE WEEK.
+Dialogue: 0,0:03:22.68,0:03:23.80,Default,,0,0,0,,&gt;&gt; AND BOTH OF THEM ARE WAY
+Dialogue: 0,0:03:23.89,0:03:25.75,Default,,0,0,0,,COOLER THAN THE OLD NEW KID.
+Dialogue: 0,0:03:25.84,0:03:26.86,Default,,0,0,0,,&gt;&gt; WELCOME TO CHARLES DARWIN
+Dialogue: 0,0:03:26.96,0:03:29.29,Default,,0,0,0,,MIDDLE SCHOOL, MR. STUPID HAND.
+Dialogue: 0,0:03:29.39,0:03:30.77,Default,,0,0,0,,NOW IF YOU'LL JUST FILL OUT
+Dialogue: 0,0:03:30.86,0:03:32.08,Default,,0,0,0,,THIS PAPERWORK, WE'LL GET YOU
+Dialogue: 0,0:03:32.17,0:03:33.29,Default,,0,0,0,,INTO THE DATABASE SO WE CAN
+Dialogue: 0,0:03:33.39,0:03:36.11,Default,,0,0,0,,START REAPING--UH, EARNING THE
+Dialogue: 0,0:03:36.20,0:03:37.64,Default,,0,0,0,,FUNDING THAT ALLOWS US TO EDIFY
+Dialogue: 0,0:03:37.73,0:03:38.85,Default,,0,0,0,,YOU IN THE MANNER IN WHICH YOU
+Dialogue: 0,0:03:38.95,0:03:40.49,Default,,0,0,0,,ARE ENTITLED AS A RESIDENT OF
+Dialogue: 0,0:03:40.58,0:03:41.64,Default,,0,0,0,,THIS STATE.
+Dialogue: 0,0:03:41.73,0:03:43.84,Default,,0,0,0,,AUF WIEDERSEHEN!
+Dialogue: 0,0:03:43.94,0:03:45.09,Default,,0,0,0,,&gt;&gt; THINK YOU'RE BETTER THAN ME,
+Dialogue: 0,0:03:45.18,0:03:45.82,Default,,0,0,0,,HUH?
+Dialogue: 0,0:03:45.92,0:03:47.87,Default,,0,0,0,,NO, NEW KID?
+Dialogue: 0,0:03:47.96,0:03:48.89,Default,,0,0,0,,WE'LL SEE.
+Dialogue: 0,0:03:48.99,0:03:51.04,Default,,0,0,0,,STARE DOWN!
+Dialogue: 0,0:03:51.19,0:03:52.79,Default,,0,0,0,,&gt;&gt; STARE DOWN, STARE DOWN,
+Dialogue: 0,0:03:52.89,0:03:54.36,Default,,0,0,0,,STARE DOWN!
+Dialogue: 0,0:03:54.45,0:03:55.06,Default,,0,0,0,,&gt;&gt; OK, WINDSOR.
+Dialogue: 0,0:03:55.16,0:03:56.38,Default,,0,0,0,,WOULD YOU LIKE TO EXPLAIN WHAT
+Dialogue: 0,0:03:56.47,0:03:58.07,Default,,0,0,0,,IS GOING ON HERE?
+Dialogue: 0,0:03:58.16,0:03:59.73,Default,,0,0,0,,&gt;&gt; UM, ZOO ANIMALS SOMETIMES
+Dialogue: 0,0:03:59.82,0:04:01.45,Default,,0,0,0,,HAVE TROUBLE DIFFERENTIATING
+Dialogue: 0,0:04:01.55,0:04:03.34,Default,,0,0,0,,PUPPETS FROM LIVING CREATURES.
+Dialogue: 0,0:04:03.44,0:04:04.37,Default,,0,0,0,,IT HAS SOMETHING TO DO WITH
+Dialogue: 0,0:04:04.46,0:04:08.06,Default,,0,0,0,,EARLY CHILDHOOD MEMORIES.
+Dialogue: 0,0:04:09.86,0:04:12.83,Default,,0,0,0,,&gt;&gt; MOMMSY!
+Dialogue: 0,0:04:12.93,0:04:15.55,Default,,0,0,0,,[SCREECHING]
+Dialogue: 0,0:04:15.65,0:04:17.89,Default,,0,0,0,,&gt;&gt; OK. I UNDERSTAND ABOUT THEM,
+Dialogue: 0,0:04:17.98,0:04:19.26,Default,,0,0,0,,BUT YOU, WINDSOR?
+Dialogue: 0,0:04:19.36,0:04:20.26,Default,,0,0,0,,YOU'RE ACTUALLY WORKING THE
+Dialogue: 0,0:04:20.35,0:04:21.21,Default,,0,0,0,,PUPPET.
+Dialogue: 0,0:04:21.31,0:04:22.30,Default,,0,0,0,,SURELY YOU KNOW THAT TEDDY
+Dialogue: 0,0:04:22.39,0:04:23.48,Default,,0,0,0,,TRUMAN ISN'T A REAL LIVING
+Dialogue: 0,0:04:23.58,0:04:24.83,Default,,0,0,0,,CREATURE, RIGHT?
+Dialogue: 0,0:04:24.92,0:04:25.98,Default,,0,0,0,,&gt;&gt; I THOUGHT I DID.
+Dialogue: 0,0:04:26.07,0:04:27.19,Default,,0,0,0,,HOWEVER, MY DEDICATION TO
+Dialogue: 0,0:04:27.29,0:04:28.70,Default,,0,0,0,,BECOMING THE FIRST-EVER
+Dialogue: 0,0:04:28.79,0:04:31.12,Default,,0,0,0,,SUCCESSFUL ANIMAL VENTRILOQUIST
+Dialogue: 0,0:04:31.22,0:04:32.34,Default,,0,0,0,,APPEARS TO HAVE CAUSED
+Dialogue: 0,0:04:32.43,0:04:33.77,Default,,0,0,0,,SOMETHING I MY BRAIN TO GO
+Dialogue: 0,0:04:33.87,0:04:35.95,Default,,0,0,0,,KURBOINGY-BOINGY.
+Dialogue: 0,0:04:36.04,0:04:37.64,Default,,0,0,0,,ALLOW ME TO WAX RHAPSODIC.
+Dialogue: 0,0:04:37.74,0:04:38.54,Default,,0,0,0,,I WAS AT HOME PUTTING A NEW
+Dialogue: 0,0:04:38.63,0:04:40.29,Default,,0,0,0,,SPIN ON A CLASSIC VENTRILOQUISM
+Dialogue: 0,0:04:40.39,0:04:42.18,Default,,0,0,0,,ROUTINE.
+Dialogue: 0,0:04:42.28,0:04:43.27,Default,,0,0,0,,&gt;&gt; SO YOU'RE SAYING WHO'S ON
+Dialogue: 0,0:04:43.37,0:04:44.17,Default,,0,0,0,,FIRST?
+Dialogue: 0,0:04:44.26,0:04:45.86,Default,,0,0,0,,&gt;&gt; YES. YES, I AM.
+Dialogue: 0,0:04:45.95,0:04:47.36,Default,,0,0,0,,&gt;&gt; AND WHAT'S ON SECOND?
+Dialogue: 0,0:04:47.46,0:04:49.35,Default,,0,0,0,,&gt;&gt; THAT IS PRECISELY THE CASE.
+Dialogue: 0,0:04:49.44,0:04:51.10,Default,,0,0,0,,&gt;&gt; AND I DON'T KNOW'S ON THIRD?
+Dialogue: 0,0:04:51.20,0:04:52.32,Default,,0,0,0,,&gt;&gt; THAT PRETTY MUCH COVERS ALL
+Dialogue: 0,0:04:52.41,0:04:53.31,Default,,0,0,0,,THE BASES.
+Dialogue: 0,0:04:53.40,0:04:54.78,Default,,0,0,0,,&gt;&gt; THANKS FOR CLEARING THAT UP.
+Dialogue: 0,0:04:54.87,0:04:55.45,Default,,0,0,0,,WHOO-HOO!
+Dialogue: 0,0:04:55.55,0:04:56.03,Default,,0,0,0,,WHOO-HOO!
+Dialogue: 0,0:04:56.12,0:04:59.51,Default,,0,0,0,,WHOO-HOO!
+Dialogue: 0,0:04:59.60,0:05:01.20,Default,,0,0,0,,&gt;&gt; OW.
+Dialogue: 0,0:05:01.30,0:05:02.42,Default,,0,0,0,,I GUESS WHAT I'M SAYING IS,
+Dialogue: 0,0:05:02.51,0:05:03.82,Default,,0,0,0,,I'VE GOT A TERRIBLE CASE OF
+Dialogue: 0,0:05:03.92,0:05:05.23,Default,,0,0,0,,VENTRILOQUITIS.
+Dialogue: 0,0:05:05.33,0:05:06.86,Default,,0,0,0,,&gt;&gt; VENTRILOQUITIS?
+Dialogue: 0,0:05:06.96,0:05:07.86,Default,,0,0,0,,&gt;&gt; I WIN!
+Dialogue: 0,0:05:07.95,0:05:10.19,Default,,0,0,0,,IN YOUR FACE, STUPID HAND!
+Dialogue: 0,0:05:10.28,0:05:11.94,Default,,0,0,0,,&gt;&gt; TEDDY, GLOATING IS WRONG.
+Dialogue: 0,0:05:12.04,0:05:12.74,Default,,0,0,0,,&gt;&gt; SHUT IT!
+Dialogue: 0,0:05:12.84,0:05:14.31,Default,,0,0,0,,YOU'RE NOT THE BOSS OF ME!
+Dialogue: 0,0:05:14.41,0:05:15.59,Default,,0,0,0,,&gt;&gt; YOU CAN SEE I HAVE QUITE A
+Dialogue: 0,0:05:15.69,0:05:16.36,Default,,0,0,0,,DILEMMA.
+Dialogue: 0,0:05:16.45,0:05:17.60,Default,,0,0,0,,APPARENTLY MY DEDICATION TO THE
+Dialogue: 0,0:05:17.70,0:05:19.01,Default,,0,0,0,,ANCIENT AND UNDERAPPRECIATED
+Dialogue: 0,0:05:19.11,0:05:20.90,Default,,0,0,0,,ART OF VENTRILOQUISM HAS DRIVEN
+Dialogue: 0,0:05:20.99,0:05:22.91,Default,,0,0,0,,ME TO MADNESS OR POSSIBLY
+Dialogue: 0,0:05:23.01,0:05:24.80,Default,,0,0,0,,BEYOND.
+Dialogue: 0,0:05:24.89,0:05:25.66,Default,,0,0,0,,THIS IS NO DOUBT WHY THERE'S
+Dialogue: 0,0:05:25.75,0:05:26.90,Default,,0,0,0,,NEVER BEEN A SUCCESSFUL ANIMAL
+Dialogue: 0,0:05:27.00,0:05:28.41,Default,,0,0,0,,VENTRILOQUIST ACT.
+Dialogue: 0,0:05:28.50,0:05:30.77,Default,,0,0,0,,ANYWAY, ADAM, PLEASE HELP ME.
+Dialogue: 0,0:05:30.87,0:05:31.96,Default,,0,0,0,,HELP ME FIND MY WAY HOME FROM
+Dialogue: 0,0:05:32.05,0:05:33.11,Default,,0,0,0,,CRAZYTOWN.
+Dialogue: 0,0:05:33.20,0:05:34.45,Default,,0,0,0,,&gt;&gt; UH, WHY DON'T YOU JUST TAKE
+Dialogue: 0,0:05:34.55,0:05:36.34,Default,,0,0,0,,TEDDY OFF YOUR HAND?
+Dialogue: 0,0:05:36.43,0:05:38.45,Default,,0,0,0,,&gt;&gt; OH. THERE'S A PLAN OF ACTION
+Dialogue: 0,0:05:38.54,0:05:40.52,Default,,0,0,0,,I HADN'T CONSIDERED.
+Dialogue: 0,0:05:40.62,0:05:43.88,Default,,0,0,0,,AAH!
+Dialogue: 0,0:05:43.98,0:05:45.04,Default,,0,0,0,,SO THAT'S NOT GONNA WORK.
+Dialogue: 0,0:05:45.13,0:05:46.28,Default,,0,0,0,,APPARENTLY, TEDDY HAS FEARSOME
+Dialogue: 0,0:05:46.37,0:05:47.46,Default,,0,0,0,,JAW STRENGTH.
+Dialogue: 0,0:05:47.56,0:05:49.58,Default,,0,0,0,,UNH!
+Dialogue: 0,0:05:49.67,0:05:50.66,Default,,0,0,0,,&gt;&gt; IF YOU THINK MY BITE'S BAD,
+Dialogue: 0,0:05:50.75,0:05:51.90,Default,,0,0,0,,WAIT TILL YOU HEAR MY BARK.
+Dialogue: 0,0:05:52.00,0:05:52.93,Default,,0,0,0,,WHOO-HOO!
+Dialogue: 0,0:05:53.02,0:05:53.66,Default,,0,0,0,,WHOO-HOO!
+Dialogue: 0,0:05:53.76,0:05:54.66,Default,,0,0,0,,WHOO-HOO!
+Dialogue: 0,0:05:54.75,0:05:57.09,Default,,0,0,0,,&gt;&gt; HA HA HA!
+Dialogue: 0,0:05:57.18,0:05:58.97,Default,,0,0,0,,&gt;&gt; I'VE GROWN TO HATE TEDDY SO.
+Dialogue: 0,0:05:59.07,0:06:01.37,Default,,0,0,0,,&gt;&gt; LET ME SEE WHAT I CAN DO.
+Dialogue: 0,0:06:01.46,0:06:03.60,Default,,0,0,0,,&gt;&gt; WATCH THE MOUTH.
+Dialogue: 0,0:06:03.70,0:06:05.14,Default,,0,0,0,,&gt;&gt; HEY, YOU BIG JERK!
+Dialogue: 0,0:06:05.23,0:06:06.03,Default,,0,0,0,,LET ME GO!
+Dialogue: 0,0:06:06.13,0:06:07.60,Default,,0,0,0,,HELP, HELP!
+Dialogue: 0,0:06:07.70,0:06:09.30,Default,,0,0,0,,AAH!
+Dialogue: 0,0:06:09.39,0:06:11.05,Default,,0,0,0,,&gt;&gt; WINDSOR, CUT IT OUT.
+Dialogue: 0,0:06:11.15,0:06:12.69,Default,,0,0,0,,I'M TRYING TO HELP YOU.
+Dialogue: 0,0:06:12.78,0:06:13.80,Default,,0,0,0,,&gt;&gt; I DIDN'T SAY IT, ADAM.
+Dialogue: 0,0:06:13.90,0:06:14.67,Default,,0,0,0,,TEDDY DID.
+Dialogue: 0,0:06:14.76,0:06:16.87,Default,,0,0,0,,&gt;&gt; AAH!
+Dialogue: 0,0:06:16.97,0:06:18.35,Default,,0,0,0,,&gt;&gt; ADAM AND STUPID HAND, IF
+Dialogue: 0,0:06:18.44,0:06:19.50,Default,,0,0,0,,YOU'RE GONNA GANG UP ON POOR
+Dialogue: 0,0:06:19.59,0:06:21.77,Default,,0,0,0,,TEDDY, I'LL BE FORCED BY LAW TO
+Dialogue: 0,0:06:21.86,0:06:24.32,Default,,0,0,0,,SEPARATE YOU.
+Dialogue: 0,0:06:24.42,0:06:26.44,Default,,0,0,0,,AW, THAT'S NICE.
+Dialogue: 0,0:06:26.53,0:06:28.00,Default,,0,0,0,,OH, AND I LOVE THE BOW TIE,
+Dialogue: 0,0:06:28.09,0:06:29.08,Default,,0,0,0,,TEDDY.
+Dialogue: 0,0:06:29.18,0:06:30.84,Default,,0,0,0,,GLAD TO SEE TEEN FASHION TAKING
+Dialogue: 0,0:06:30.94,0:06:32.57,Default,,0,0,0,,A MUCH NEEDED TURN DOWN DECENCY
+Dialogue: 0,0:06:32.66,0:06:33.75,Default,,0,0,0,,LANE.
+Dialogue: 0,0:06:33.85,0:06:35.42,Default,,0,0,0,,&gt;&gt; BOW TIES!
+Dialogue: 0,0:06:35.51,0:06:36.66,Default,,0,0,0,,&gt;&gt; TOODOLOO!
+Dialogue: 0,0:06:36.76,0:06:37.50,Default,,0,0,0,,&gt;&gt; HEY, WINDSOR.
+Dialogue: 0,0:06:37.59,0:06:38.65,Default,,0,0,0,,I'VE GOT AN IDEA.
+Dialogue: 0,0:06:38.74,0:06:39.96,Default,,0,0,0,,&gt;&gt; WELL, THERE'S A FIRST TIME
+Dialogue: 0,0:06:40.05,0:06:41.04,Default,,0,0,0,,FOR EVERYTHING.
+Dialogue: 0,0:06:41.14,0:06:44.91,Default,,0,0,0,,WHOO-HOO!
+Dialogue: 0,0:06:45.00,0:06:46.31,Default,,0,0,0,,&gt;&gt; NOW, EXPLAIN TO ME AGAIN HOW
+Dialogue: 0,0:06:46.41,0:06:47.82,Default,,0,0,0,,DEFACING SCHOOL PROPERTY WILL
+Dialogue: 0,0:06:47.91,0:06:50.37,Default,,0,0,0,,GET THE DUMMY OFF MY BACK, SO
+Dialogue: 0,0:06:50.47,0:06:51.37,Default,,0,0,0,,TO SPEAK.
+Dialogue: 0,0:06:51.46,0:06:52.64,Default,,0,0,0,,&gt;&gt; WHEN PIXIEFROG CATCHES YOU
+Dialogue: 0,0:06:52.74,0:06:53.76,Default,,0,0,0,,AND TEDDY, HE'LL BE FORCED TO
+Dialogue: 0,0:06:53.86,0:06:54.88,Default,,0,0,0,,SEPARATE YOU.
+Dialogue: 0,0:06:54.98,0:06:56.74,Default,,0,0,0,,&gt;&gt; NOT IF I BITE HIM FIRST!
+Dialogue: 0,0:06:56.83,0:06:58.46,Default,,0,0,0,,&gt;&gt; TEDDY, PLEASE.
+Dialogue: 0,0:06:58.56,0:06:59.46,Default,,0,0,0,,&gt;&gt; IF YOU BITE PRINCIPAL
+Dialogue: 0,0:06:59.55,0:07:01.02,Default,,0,0,0,,PIXIEFROG, YOU'LL GO TO JUVIE,
+Dialogue: 0,0:07:01.12,0:07:02.08,Default,,0,0,0,,TEDDY.
+Dialogue: 0,0:07:02.17,0:07:02.84,Default,,0,0,0,,&gt;&gt; THERE'S NO JUVIE FOR
+Dialogue: 0,0:07:02.94,0:07:04.41,Default,,0,0,0,,PUPPETS, IDIOT!
+Dialogue: 0,0:07:04.50,0:07:05.24,Default,,0,0,0,,&gt;&gt; ERR!
+Dialogue: 0,0:07:05.34,0:07:06.17,Default,,0,0,0,,AAH!
+Dialogue: 0,0:07:06.26,0:07:07.09,Default,,0,0,0,,AAH!
+Dialogue: 0,0:07:07.19,0:07:08.88,Default,,0,0,0,,LET ME AT HIM!
+Dialogue: 0,0:07:08.98,0:07:12.59,Default,,0,0,0,,&gt;&gt; WHAT IS ALL THE RUCKUS?
+Dialogue: 0,0:07:12.69,0:07:13.55,Default,,0,0,0,,HELLO?
+Dialogue: 0,0:07:21.80,0:07:23.62,Default,,0,0,0,,AAH!
+Dialogue: 0,0:07:23.72,0:07:25.22,Default,,0,0,0,,&gt;&gt; TWO DETENTIONS?
+Dialogue: 0,0:07:25.32,0:07:26.63,Default,,0,0,0,,&gt;&gt; ONE FOR YOU AND ONE FOR YOUR
+Dialogue: 0,0:07:26.72,0:07:28.26,Default,,0,0,0,,NEW DELINQUENT FRIEND STUPID
+Dialogue: 0,0:07:28.35,0:07:29.37,Default,,0,0,0,,HAND.
+Dialogue: 0,0:07:29.47,0:07:30.59,Default,,0,0,0,,KEEP IT UP, BOYS, AND YOU'LL
+Dialogue: 0,0:07:30.69,0:07:32.51,Default,,0,0,0,,WIND UP IN JUVIE.
+Dialogue: 0,0:07:32.60,0:07:33.27,Default,,0,0,0,,[WHISTLE BLOWS]
+Dialogue: 0,0:07:33.37,0:07:34.14,Default,,0,0,0,,&gt;&gt; OK, STUDENTS!
+Dialogue: 0,0:07:34.23,0:07:35.32,Default,,0,0,0,,TIME TO CHOOSE SIDES FOR
+Dialogue: 0,0:07:35.42,0:07:36.70,Default,,0,0,0,,ULTIMATE FETCH.
+Dialogue: 0,0:07:36.79,0:07:38.04,Default,,0,0,0,,&gt;&gt; I'LL TAKE HENRY.
+Dialogue: 0,0:07:38.13,0:07:39.66,Default,,0,0,0,,&gt;&gt; BOO-YA!
+Dialogue: 0,0:07:39.76,0:07:41.20,Default,,0,0,0,,&gt;&gt; IT'S YOUR TURN TO PICK, JAKE.
+Dialogue: 0,0:07:41.36,0:07:43.09,Default,,0,0,0,,&gt;&gt; I WANT DICKIE!
+Dialogue: 0,0:07:43.19,0:07:46.61,Default,,0,0,0,,&gt;&gt; ALL RIGHT!
+Dialogue: 0,0:07:46.70,0:07:48.49,Default,,0,0,0,,&gt;&gt; WELL, WELL, WELL, I GUESS
+Dialogue: 0,0:07:48.59,0:07:49.46,Default,,0,0,0,,WE'LL HAVE TO SPLIT THOSE TWO
+Dialogue: 0,0:07:49.55,0:07:50.25,Default,,0,0,0,,UP.
+Dialogue: 0,0:07:50.35,0:07:51.37,Default,,0,0,0,,I'LL TAKE WINDSOR.
+Dialogue: 0,0:07:51.47,0:07:52.24,Default,,0,0,0,,COME ON, WINDSOR.
+Dialogue: 0,0:07:52.33,0:07:53.93,Default,,0,0,0,,LEAVE THE DUMMY BEHIND.
+Dialogue: 0,0:07:54.02,0:07:56.19,Default,,0,0,0,,&gt;&gt; WAIT! THAT ISN'T FAIR.
+Dialogue: 0,0:07:56.29,0:07:57.35,Default,,0,0,0,,&gt;&gt; WHAT DO YOU MEAN?
+Dialogue: 0,0:07:57.44,0:07:58.43,Default,,0,0,0,,LYON'S TEAM CAPTAIN.
+Dialogue: 0,0:07:58.53,0:08:00.10,Default,,0,0,0,,HE GETS TO PICK.
+Dialogue: 0,0:08:00.19,0:08:01.18,Default,,0,0,0,,&gt;&gt; BUT THEN HIS TEAM WILL HAVE
+Dialogue: 0,0:08:01.28,0:08:02.30,Default,,0,0,0,,TOO MANY PLAYERS.
+Dialogue: 0,0:08:02.40,0:08:03.58,Default,,0,0,0,,&gt;&gt; 1, 2, 3, 4.
+Dialogue: 0,0:08:03.68,0:08:04.80,Default,,0,0,0,,1, 2, 3, 4.
+Dialogue: 0,0:08:04.89,0:08:06.55,Default,,0,0,0,,IT WILL BE EXACTLY EVEN.
+Dialogue: 0,0:08:06.65,0:08:07.99,Default,,0,0,0,,&gt;&gt; YOU'RE NOT COUNTING STUPID
+Dialogue: 0,0:08:08.09,0:08:09.31,Default,,0,0,0,,HAND.
+Dialogue: 0,0:08:09.40,0:08:10.42,Default,,0,0,0,,&gt;&gt; HE'S RIGHT, LYON.
+Dialogue: 0,0:08:10.52,0:08:11.74,Default,,0,0,0,,WITH STUPID HAND, YOU DO HAVE
+Dialogue: 0,0:08:11.83,0:08:13.30,Default,,0,0,0,,TOO MANY PLAYERS.
+Dialogue: 0,0:08:13.40,0:08:14.49,Default,,0,0,0,,&gt;&gt; I GUESS THAT MEANS WE GET
+Dialogue: 0,0:08:14.58,0:08:16.50,Default,,0,0,0,,BOTH WINDSOR AND THE HILARIOUS
+Dialogue: 0,0:08:16.59,0:08:17.65,Default,,0,0,0,,NEW KID.
+Dialogue: 0,0:08:17.74,0:08:20.24,Default,,0,0,0,,&gt;&gt; WHOO-HOO!
+Dialogue: 0,0:08:20.33,0:08:21.61,Default,,0,0,0,,BY THE WAY, YOUR SHOE'S UNTIED,
+Dialogue: 0,0:08:21.71,0:08:22.61,Default,,0,0,0,,ADAM.
+Dialogue: 0,0:08:22.70,0:08:24.75,Default,,0,0,0,,&gt;&gt; IT IS?
+Dialogue: 0,0:08:24.84,0:08:25.64,Default,,0,0,0,,&gt;&gt; MADE YOU LOOK.
+Dialogue: 0,0:08:25.74,0:08:26.60,Default,,0,0,0,,WHOO-HOO!
+Dialogue: 0,0:08:26.69,0:08:27.68,Default,,0,0,0,,&gt;&gt; HA HA HA!
+Dialogue: 0,0:08:27.78,0:08:30.69,Default,,0,0,0,,HA HA HA!
+Dialogue: 0,0:08:30.79,0:08:31.78,Default,,0,0,0,,&gt;&gt; OK, TEAMS!
+Dialogue: 0,0:08:31.87,0:08:33.57,Default,,0,0,0,,THIS IS ULTIMATE FETCH!
+Dialogue: 0,0:08:33.66,0:08:35.23,Default,,0,0,0,,NO PAW CATCHES.
+Dialogue: 0,0:08:35.33,0:08:36.58,Default,,0,0,0,,MOUTHS ONLY!
+Dialogue: 0,0:08:36.67,0:08:38.01,Default,,0,0,0,,AND FETCH!
+Dialogue: 0,0:08:38.11,0:08:40.27,Default,,0,0,0,,[BLOWS WHISTLE]
+Dialogue: 0,0:08:45.81,0:08:47.25,Default,,0,0,0,,&gt;&gt; ARROOO!
+Dialogue: 0,0:08:58.21,0:08:58.91,Default,,0,0,0,,&gt;&gt; FOUL!
+Dialogue: 0,0:08:59.01,0:09:00.00,Default,,0,0,0,,FOUL!
+Dialogue: 0,0:09:00.10,0:09:01.00,Default,,0,0,0,,NO FAIR!
+Dialogue: 0,0:09:01.09,0:09:02.37,Default,,0,0,0,,HE CAUGHT IT WITH HIS HAND.
+Dialogue: 0,0:09:02.47,0:09:03.81,Default,,0,0,0,,&gt;&gt; NO, I DIDN'T.
+Dialogue: 0,0:09:03.90,0:09:05.47,Default,,0,0,0,,STUPID HAND CAUGHT IT IN HIS
+Dialogue: 0,0:09:05.57,0:09:06.66,Default,,0,0,0,,MOUTH.
+Dialogue: 0,0:09:06.75,0:09:08.29,Default,,0,0,0,,&gt;&gt; HMM. TRUE.
+Dialogue: 0,0:09:08.38,0:09:09.50,Default,,0,0,0,,FAIR CATCH!
+Dialogue: 0,0:09:09.60,0:09:12.19,Default,,0,0,0,,NICE PLAY, STUPID.
+Dialogue: 0,0:09:12.28,0:09:15.19,Default,,0,0,0,,&gt;&gt; YOU'RE GOING DOWN, DUMMY.
+Dialogue: 0,0:09:15.29,0:09:16.44,Default,,0,0,0,,&gt;&gt; NOT AS FAST AS YOU WILL WITH
+Dialogue: 0,0:09:16.53,0:09:21.20,Default,,0,0,0,,YOUR SHOE UNTIED.
+Dialogue: 0,0:09:21.30,0:09:22.64,Default,,0,0,0,,&gt;&gt; HEY. WHAT DO YOU KNOW?
+Dialogue: 0,0:09:22.73,0:09:23.50,Default,,0,0,0,,OW!
+Dialogue: 0,0:09:23.60,0:09:24.27,Default,,0,0,0,,&gt;&gt; WHOO-HOO!
+Dialogue: 0,0:09:24.36,0:09:25.96,Default,,0,0,0,,&gt;&gt; JERK!
+Dialogue: 0,0:09:26.06,0:09:26.99,Default,,0,0,0,,&gt;&gt; BETTER NOT LET ME INTERCEPT
+Dialogue: 0,0:09:27.08,0:09:28.90,Default,,0,0,0,,THAT STICK, LYON, BECAUSE ONCE
+Dialogue: 0,0:09:29.00,0:09:30.18,Default,,0,0,0,,I GET THESE CHOMPERS ON IT,
+Dialogue: 0,0:09:30.28,0:09:33.64,Default,,0,0,0,,I'LL NEVER LET GO.
+Dialogue: 0,0:09:33.73,0:09:35.87,Default,,0,0,0,,&gt;&gt; HMM.
+Dialogue: 0,0:09:35.97,0:09:37.25,Default,,0,0,0,,[BLOWS WHISTLE]
+Dialogue: 0,0:09:37.34,0:09:38.59,Default,,0,0,0,,&gt;&gt; LYON, QUIT HOLDING UP THE
+Dialogue: 0,0:09:38.69,0:09:42.02,Default,,0,0,0,,GAME!
+Dialogue: 0,0:09:42.11,0:09:43.13,Default,,0,0,0,,&gt;&gt; HEY, TEDDY.
+Dialogue: 0,0:09:43.22,0:09:44.08,Default,,0,0,0,,FETCH.
+Dialogue: 0,0:09:49.30,0:09:53.42,Default,,0,0,0,,&gt;&gt; I'M FREE.
+Dialogue: 0,0:09:53.52,0:09:54.61,Default,,0,0,0,,&gt;&gt; AH, MR. TRUMAN.
+Dialogue: 0,0:09:54.70,0:09:56.97,Default,,0,0,0,,I'M GLAD YOU'RE HERE.
+Dialogue: 0,0:09:57.07,0:09:58.42,Default,,0,0,0,,UNFORTUNATELY, THE STATE HAS
+Dialogue: 0,0:09:58.51,0:09:59.41,Default,,0,0,0,,FOUND A SCHOOL THAT'S
+Dialogue: 0,0:09:59.50,0:10:01.42,Default,,0,0,0,,UNDERCROWDED, SO THEY'VE
+Dialogue: 0,0:10:01.51,0:10:04.36,Default,,0,0,0,,ORDERED US TO TRANSFER YOU.
+Dialogue: 0,0:10:04.45,0:10:05.70,Default,,0,0,0,,I DON'T BLAME YOU FOR BEING
+Dialogue: 0,0:10:05.79,0:10:08.16,Default,,0,0,0,,SPEECHLESS, SON.
+Dialogue: 0,0:10:08.26,0:10:09.12,Default,,0,0,0,,WELL, WE'RE ALL GOING TO MISS
+Dialogue: 0,0:10:09.22,0:10:10.79,Default,,0,0,0,,YOU, TOO.
+Dialogue: 0,0:10:10.88,0:10:11.75,Default,,0,0,0,,YOU KNOW, YOU REALLY WERE
+Dialogue: 0,0:10:11.84,0:10:12.90,Default,,0,0,0,,FITTING IN BETTER THAN THE LAST
+Dialogue: 0,0:10:12.99,0:10:17.21,Default,,0,0,0,,NEW KID.
+Dialogue: 0,0:10:17.30,0:10:18.10,Default,,0,0,0,,COME ON, SON.
+Dialogue: 0,0:10:18.20,0:10:19.16,Default,,0,0,0,,THE DEADWEIGHT ROUTINE ISN'T
+Dialogue: 0,0:10:19.25,0:10:20.88,Default,,0,0,0,,MAKING THIS ANY EASIER.
+Dialogue: 0,0:10:20.98,0:10:22.64,Default,,0,0,0,,OFF YOU GO.
+Dialogue: 0,0:10:22.74,0:10:23.60,Default,,0,0,0,,WHOA!
+Dialogue: 0,0:10:23.70,0:10:24.28,Default,,0,0,0,,UNH!
+Dialogue: 0,0:10:29.16,0:10:30.06,Default,,0,0,0,,&gt;&gt; STRANGELY EVEN THOUGH I
+Dialogue: 0,0:10:30.15,0:10:31.30,Default,,0,0,0,,NEARLY LOST MY MARBLES BECAUSE
+Dialogue: 0,0:10:31.40,0:10:34.12,Default,,0,0,0,,OF HIM, I'M GOING TO MISS TEDDY.
+Dialogue: 0,0:10:34.21,0:10:35.65,Default,,0,0,0,,&gt;&gt; YEAH. HE REALLY WAS
+Dialogue: 0,0:10:35.75,0:10:37.09,Default,,0,0,0,,EVERYTHING WE EVER WANTED IN A
+Dialogue: 0,0:10:37.19,0:10:38.21,Default,,0,0,0,,NEW KID.
+Dialogue: 0,0:10:38.31,0:10:39.46,Default,,0,0,0,,&gt;&gt; YOU KNOW, JAKE, AS THE LAST
+Dialogue: 0,0:10:39.55,0:10:40.89,Default,,0,0,0,,NEW KIDS, STUPID HAND AND I
+Dialogue: 0,0:10:40.99,0:10:42.88,Default,,0,0,0,,REALLY FIND THAT OFFENSIVE.
+Dialogue: 0,0:10:42.97,0:10:44.06,Default,,0,0,0,,&gt;&gt; YOUR NARCISSISM KNOWS NO
+Dialogue: 0,0:10:44.16,0:10:46.11,Default,,0,0,0,,BOUNDS, MR. LYON.
+Dialogue: 0,0:10:46.20,0:10:48.57,Default,,0,0,0,,THIS IS THE LAST NEW KID, AND
+Dialogue: 0,0:10:48.66,0:10:50.96,Default,,0,0,0,,HE WAS KIND OF A DRAG.
+Dialogue: 0,0:10:51.06,0:10:52.95,Default,,0,0,0,,&gt;&gt; AAH!
+Dialogue: 0,0:10:53.04,0:10:54.70,Default,,0,0,0,,&gt;&gt; YUH!
+Dialogue: 0,0:10:54.80,0:10:58.25,Default,,0,0,0,,&gt;&gt; NOW THAT'S OFFENSIVE.
+Dialogue: 0,0:11:00.75,0:11:02.57,Default,,0,0,0,,[CAPTIONING MADE POSSIBLE BY
+Dialogue: 0,0:11:02.67,0:11:04.49,Default,,0,0,0,,TURNER ENTERTAINMENT GROUP]
+Dialogue: 0,0:11:04.58,0:11:06.40,Default,,0,0,0,,[CAPTIONED BY THE NATIONAL
+Dialogue: 0,0:11:06.50,0:11:08.32,Default,,0,0,0,,CAPTIONING INSTITUTE
+Dialogue: 0,0:11:08.42,0:11:11.15,Default,,0,0,0,,--www.ncicap.org--]
+Dialogue: 0,0:11:18.30,0:11:20.51,Default,,0,0,0,,&gt;&gt; AAH!
+Dialogue: 0,0:11:20.60,0:11:22.61,Default,,0,0,0,,[TIRES SQUEAL]
+Dialogue: 0,0:11:26.80,0:11:27.76,Default,,0,0,0,,&gt;&gt; WHOO-HOO!
